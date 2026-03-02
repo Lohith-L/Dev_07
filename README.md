@@ -129,10 +129,4 @@ Built with ❤️ during a hackathon to promote emotional well-being through sto
 
 ---
 
-If you want, I can also generate:
-
-* 📌 Badges (Build, License, Demo) for the top of the README
-* 📊 Deployment instructions
-* 💻 CLI setup steps (install, run locally)
-
 
