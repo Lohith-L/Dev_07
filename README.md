@@ -1,7 +1,7 @@
 
 # 🌿 Life Tea
 
-**Life Tea** is an AI-powered emotional storytelling platform where users can anonymously share their feelings, tag emotions, and connect with a supportive community. Built with sentiment analysis, real-time feed updates, and intuitive analytics, Life Tea focuses on emotional awareness, privacy, and meaningful connection.
+**Life Tea** is an AI-powered emotional storytelling platform where users can anonymously share their feelings, tag emotions, and connect with a supportive community. Built with sentiment analysis, real-time feed updates, and intuitive analytics, Life Tea focuses on emotional awareness, privacy, and meaningful connection..
 
 ---
 
